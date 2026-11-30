@@ -47,7 +47,7 @@ Interested in AI security, auditing models, mechanistic interpretability, behavi
 
 | repo | description | lang | last push |
 |---|---|---|---|
-| [build-secure-ai-agents](https://github.com/SadhanaSai/build-secure-ai-agents) | — | — | 2026-11-25 |
+| [build-secure-ai-agents](https://github.com/SadhanaSai/build-secure-ai-agents) | — | Python | 2026-11-30 |
 | [agent-dataflow-gate](https://github.com/SadhanaSai/agent-dataflow-gate) | Test your AI agent before each release. Block the release if… | — | 2026-11-23 |
 | [Portfolio](https://github.com/SadhanaSai/Portfolio) | — | HTML | 2026-11-04 |
 | [ai-vulnscan](https://github.com/SadhanaSai/ai-vulnscan) | — | Python | 2026-09-13 |
@@ -70,4 +70,4 @@ Interested in AI security, auditing models, mechanistic interpretability, behavi
 
 </sub>
 
-<sub>last updated 2026-11-29 14:49 UTC</sub>
+<sub>last updated 2026-11-30 17:55 UTC</sub>
