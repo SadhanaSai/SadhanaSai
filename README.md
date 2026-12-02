@@ -70,4 +70,4 @@ Interested in AI security, auditing models, mechanistic interpretability, behavi
 
 </sub>
 
-<sub>last updated 2026-11-30 17:55 UTC</sub>
+<sub>last updated 2026-12-02 00:47 UTC</sub>
