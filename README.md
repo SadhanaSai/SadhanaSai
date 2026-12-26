@@ -45,7 +45,14 @@ Interested in AI security, auditing models, mechanistic interpretability, behavi
 
 ### Repos
 
-_no public repos found_
+| repo | description | lang | last push |
+|---|---|---|---|
+| [build-secure-ai-agents](https://github.com/SadhanaSai/build-secure-ai-agents) | — | Python | 2026-12-25 |
+| [agent-dataflow-gate](https://github.com/SadhanaSai/agent-dataflow-gate) | Test your AI agent before each release. Block the release if… | — | 2026-12-08 |
+| [Portfolio](https://github.com/SadhanaSai/Portfolio) | — | HTML | 2026-11-04 |
+| [ai-vulnscan](https://github.com/SadhanaSai/ai-vulnscan) | — | Python | 2026-09-13 |
+| [amblyopia-visual-snow-train](https://github.com/SadhanaSai/amblyopia-visual-snow-train) | Dichoptic training + NOPT web app for amblyopia and visual s… | TypeScript | 2026-09-08 |
+| [spec-gaming-agents](https://github.com/SadhanaSai/spec-gaming-agents) | Demonstration Framework for Specification Gaming in Agentic … | Shell | 2026-08-04 |
 
 ---
 
@@ -63,4 +70,4 @@ _no public repos found_
 
 </sub>
 
-<sub>last updated 2026-12-25 12:53 UTC</sub>
+<sub>last updated 2026-12-26 12:11 UTC</sub>
